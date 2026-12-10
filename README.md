@@ -5,6 +5,10 @@ LEO is a Python based Secure Voice AI Assistant developed as a college project.
 It allows users to interact with the assistant using both voice and keyboard commands through a graphical user interface.
 LEO focuses on user privacy and secure file handling. It includes features for file analysis, privacy warnings, and file-sharing workflows.
 
+## LEO Dashboard
+Here is a screenshot of the LEO assistant interface.
+![LEO Dashboard](leo-dashboard.png)
+
 Technologies Used
 - Python
 - CustomTkinter
