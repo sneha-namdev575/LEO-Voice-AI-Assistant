@@ -7,7 +7,7 @@ LEO focuses on user privacy and secure file handling. It includes features for f
 
 ## LEO Dashboard
 Here is a screenshot of the LEO assistant interface.
-![LEO Dashboard](leo-dashboard.png)
+![LEO Dashboard](leo-dashboard.png.png)
 
 Technologies Used
 - Python
